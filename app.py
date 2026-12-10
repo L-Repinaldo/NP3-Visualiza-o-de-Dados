@@ -16,7 +16,7 @@ app = Dash(
     assets_folder=str(ASSETS_DIR),
 )
 
-app.title = "Coffee Sales Dashboard"
+app.title = "Painel de Vendas da Cafeteria"
 
 app.layout = html.Div(
     className="app-container",
@@ -25,16 +25,16 @@ app.layout = html.Div(
             className="header",
             children=[
                 html.Div(
-                    "Coffee Analytics",
+                    "Cafeteria Analytics",
                     className="logo",
                 ),
 
                 html.Nav(
                     className="navigation",
                     children=[
-                        dcc.Link("Overview", href="/"),
-                        dcc.Link("Sales", href="/sales"),
-                        dcc.Link("Products", href="/products"),
+                        dcc.Link("Visão Geral", href="/"),
+                        dcc.Link("Vendas", href="/sales"),
+                        dcc.Link("Produtos", href="/products"),
                     ],
                 ),
             ],
@@ -50,7 +50,7 @@ app.layout = html.Div(
         html.Footer(
             className="footer",
             children=[
-                "Coffee Analytics | Python Dashboard",
+                "Cafeteria Analytics | Painel em Python",
             ],
         ),
     ],
