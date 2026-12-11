@@ -24,6 +24,10 @@ def layout():
 
 
     products = sorted( df["coffee_name"].dropna().unique() )
+
+    start_date = df["Date"].min().date()
+    end_date = df["Date"].max().date()
+    
     
     return html.Main(
         className="page overview-page",
@@ -45,6 +49,10 @@ def layout():
                             html.Label("Período"),
                             dcc.DatePickerRange(
                                 id="overview-date-range",
+                                start_date=start_date,
+                                end_date=end_date,
+                                min_date_allowed=start_date,
+                                max_date_allowed=end_date,
                                 start_date_placeholder_text="Data inicial",
                                 end_date_placeholder_text="Data final",
                                 display_format="DD/MM/YYYY",
