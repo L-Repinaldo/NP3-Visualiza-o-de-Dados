@@ -79,3 +79,168 @@ body {
     color: #849084;
     font-size: 13px;
 }
+
+/* ===================== Páginas ===================== */
+
+.page {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.page-header h1 {
+    margin: 0 0 6px;
+    font-size: 28px;
+    color: #e1e4da;
+}
+
+.page-header p {
+    margin: 0;
+    color: #849084;
+}
+
+/* ===================== Filtros ===================== */
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    padding: 16px 20px;
+
+    background-color: #171d19;
+    border: 1px solid #29332c;
+    border-radius: 12px;
+}
+
+.filter {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 260px;
+    flex: 1;
+}
+
+.filter > label {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #849084;
+}
+
+/* Tema escuro dos componentes do Dash 4 (Dropdown, DatePicker...).
+   O Dash 4 estiliza seus componentes por variáveis CSS. */
+:root {
+    --Dash-Fill-Inverse-Strong: #101512;      /* fundo dos campos/menus */
+    --Dash-Fill-Interactive-Strong: #b8f36b;  /* destaque (seleção)     */
+    --Dash-Fill-Interactive-Weak: rgba(184, 243, 107, 0.10);
+    --Dash-Fill-Primary-Hover: rgba(184, 243, 107, 0.08);
+    --Dash-Fill-Primary-Active: rgba(184, 243, 107, 0.16);
+    --Dash-Fill-Disabled: #1d241f;
+    --Dash-Text-Strong: #e1e4da;
+    --Dash-Text-Primary: #e1e4da;
+    --Dash-Text-Weak: #aeb8ae;
+    --Dash-Text-Disabled: #6b756b;
+    --Dash-Stroke-Strong: #3a463d;
+    --Dash-Stroke-Weak: #29332c;
+    --Dash-Shading-Weak: rgba(0, 0, 0, 0.35);
+    --Dash-Shading-Strong: rgba(0, 0, 0, 0.5);
+}
+
+.filter .dash-datepicker-input,
+.filter .dash-dropdown {
+    color: #e1e4da;
+}
+
+/* ===================== KPIs ===================== */
+
+.overview-kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+}
+
+.kpi-card {
+    padding: 20px;
+    background-color: #171d19;
+    border: 1px solid #29332c;
+    border-radius: 12px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.kpi-card:hover {
+    border-color: #b8f36b;
+    transform: translateY(-2px);
+}
+
+.kpi-card h3 {
+    margin: 0 0 8px;
+    font-size: 13px;
+    font-weight: normal;
+    color: #849084;
+}
+
+.kpi-card p {
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+    color: #b8f36b;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ===================== Gráficos ===================== */
+
+.overview-chart-section,
+.sales-chart-section,
+.chart-card {
+    padding: 20px;
+    background-color: #171d19;
+    border: 1px solid #29332c;
+    border-radius: 12px;
+}
+
+.section-header {
+    margin-bottom: 8px;
+}
+
+.section-header h2,
+.chart-card h2 {
+    margin: 0 0 4px;
+    font-size: 18px;
+    color: #e1e4da;
+}
+
+.section-header p {
+    margin: 0;
+    font-size: 13px;
+    color: #849084;
+}
+
+.charts {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    gap: 24px;
+}
+
+/* ===================== Responsivo ===================== */
+
+@media (max-width: 720px) {
+    .header {
+        height: auto;
+        padding: 16px;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .main-content {
+        padding: 16px;
+    }
+
+    .charts {
+        grid-template-columns: 1fr;
+    }
+
+    .filter {
+        min-width: 100%;
+    }
+}
